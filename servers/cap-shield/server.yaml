@@ -1,0 +1,16 @@
+name: cap-shield
+type: remote
+meta:
+  category: ai
+  tags:
+    - ai
+    - memory
+    - compression
+    - remote
+about:
+  title: CAP-Shield
+  description: Memory selection for AI agents within a token budget, lossless traffic compression and signed agent passes. Hosted in Stockholm; no language model is called.
+  icon: https://www.google.com/s2/favicons?domain=cap-shield.se&sz=64
+remote:
+  transport_type: streamable-http
+  url: https://cap-shield.se/mcp
